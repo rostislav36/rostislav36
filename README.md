@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I am full-stack developer
+
 <!--
 **rostislav36/rostislav36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
